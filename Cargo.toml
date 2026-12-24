@@ -1,0 +1,20 @@
+[package]
+name = "lovely-gemini"
+version = "0.1.0"
+edition = "2021"
+description = "CLI for Gemini Web (images + chat) via real Chrome + CDP"
+license = "MIT"
+
+[dependencies]
+base64 = "0.22"
+futures-util = "0.3"
+reqwest = { version = "0.12", default-features = false, features = ["json"] }
+serde = { version = "1", features = ["derive"] }
+serde_json = "1"
+tokio = { version = "1", features = ["macros", "rt-multi-thread", "net", "time", "sync", "io-util", "io-std", "signal"] }
+tokio-tungstenite = "0.24"
+
+[profile.release]
+opt-level = "s"
+lto = "thin"
+strip = true

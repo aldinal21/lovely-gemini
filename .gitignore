@@ -1,0 +1,6 @@
+/target
+/.lovely-gemini/
+chrome-profile/
+config.json
+*.log
+
