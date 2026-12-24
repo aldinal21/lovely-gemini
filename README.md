@@ -3,7 +3,7 @@
 CLI untuk **Gemini Web** (gambar + quota, chat menyusul) — Rust, satu binary, tanpa API key.
 Mengemudikan **Google Chrome asli** lewat Chrome DevTools Protocol (CDP) dengan profil terpisah; **tidak mengambil/menyalin cookie**.
 
-Fork dari [banana-mcp](../banana-mcp). Bedanya: ini CLI, bukan MCP server — profil, port CDP, dan folder output sendiri supaya tidak bentrok dengan banana-mcp.
+CLI mandiri dengan profil Chrome, port CDP, dan folder output sendiri.
 
 ## Build
 
@@ -70,7 +70,7 @@ Chat nanti tinggal memilih item berdasarkan `data-mode-id` atau label yang cocok
 
 ## Batasan
 
-- Sama seperti banana-mcp: otomasi web unofficial, bisa rusak kalau tampilan Gemini berubah; pakai akun sendiri dan wajar.
+- Otomasi web unofficial, bisa rusak kalau tampilan Gemini berubah; pakai akun sendiri dan wajar.
 - Mode senyap (desktop tersembunyi) khusus Windows.
 - **Chat belum diimplementasikan** — baru `login`, `image`, `usage`, `models`.
 - Belum ada reference image / image editing; tiap panggilan = chat baru.

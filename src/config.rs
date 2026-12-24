@@ -71,7 +71,7 @@ impl Default for Config {
             home.join("lovely-gemini-output")
         };
         Self {
-            // Separate port/profile from banana-mcp so both tools never share a Chrome instance.
+            // Dedicated port/profile so this CLI never shares a Chrome instance with other tools.
             cdp_port: 9224,
             chrome_path: String::new(),
             profile_dir: base_dir()

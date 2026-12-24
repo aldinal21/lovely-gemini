@@ -256,7 +256,7 @@ pub fn schema() -> Value {
             "optional": true,
             "validation": "Kalau file ada tapi JSON tidak valid / tipe salah / cdp_port 0 -> perintah gagal exit 1 dengan pesan jelas (tidak diam-diam memakai default).",
             "fields": [
-                { "name": "cdp_port", "type": "u16", "default": d.cdp_port, "description": "Port CDP Chrome automation (beda dari banana-mcp)." },
+                { "name": "cdp_port", "type": "u16", "default": d.cdp_port, "description": "Port CDP Chrome automation (default 9224)." },
                 { "name": "chrome_path", "type": "string", "default": "", "description": "Path chrome.exe; kosong = cari otomatis (Chrome/Edge)." },
                 { "name": "profile_dir", "type": "string", "default": d.profile_dir, "description": "Folder profil Chrome berisi sesi login (rahasia)." },
                 { "name": "output_dir", "type": "string", "default": d.output_dir, "description": "Folder output default untuk gambar." },
